@@ -1,0 +1,13 @@
+names:
+- work_shoe
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: work-shoes-0twrm
+  url: https://universe.roboflow.com/work-shoes/work-shoes-0twrm/dataset/2
+  version: 2
+  workspace: work-shoes
+test: test/images
+train: train/images
+val: valid/images
+path: /content/work-shoes-2

@@ -1,0 +1,9 @@
+ultralytics==8.3.187
+roboflow==1.1.39
+onnx==1.17.0
+onnxruntime==1.22.1
+pandas==2.2.2
+opencv-python
+matplotlib
+tabulate
+torch

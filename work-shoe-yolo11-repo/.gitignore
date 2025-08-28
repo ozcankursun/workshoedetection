@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+
+# datasets (Roboflow/raw)
+work-shoes-2/
+datasets/
+*.cache
+
+# big artifacts
+*.zip
+*.onnx.tmp
